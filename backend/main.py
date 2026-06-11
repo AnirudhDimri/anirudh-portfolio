@@ -84,6 +84,7 @@ async def contact(form: ContactForm):
 
 # ── Health Check ──────────────────────────────────────────────────
 @app.get("/api/health")
+@app.head("/api/health")
 async def health():
     return {"status": "ok", "service": "Anirudh Dimri Portfolio"}
 
